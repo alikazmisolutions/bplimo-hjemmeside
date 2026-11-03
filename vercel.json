@@ -1,0 +1,23 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/ydelser", "destination": "/#ydelser", "permanent": true },
+    { "source": "/biler", "destination": "/#biler", "permanent": true },
+    { "source": "/om-os", "destination": "/#om", "permanent": true },
+    { "source": "/booking", "destination": "/#booking", "permanent": true },
+    { "source": "/kontakt", "destination": "/#booking", "permanent": true }
+  ],
+  "headers": [
+    { "source": "/(.*)\\.(woff2|js)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }] },
+    { "source": "/(.*)\\.(jpg|png)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }] },
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+      ]
+    }
+  ]
+}

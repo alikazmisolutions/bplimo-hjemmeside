@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Pearl Limousine – Eksklusiv limousineservice i Mercedes EQV</title>
+<meta name="description" content="Black Pearl Limousine: eksklusiv, 100% elektrisk limousineservice i Mercedes EQV AMG Line og XPeng G9. Lufthavnstransfer, timekørsel, event, bryllup og konfirmation i hele Danmark. Betaling på stedet.">
+<link rel="canonical" href="https://www.bplimo.dk/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.bplimo.dk/">
+<meta property="og:title" content="Black Pearl Limousine – Rejsen er en del af destinationen">
+<meta property="og:description" content="Eksklusiv, elektrisk limousineservice i hele Danmark. Book din tur i dag.">
+<meta property="og:image" content="https://www.bplimo.dk/og.jpg">
+<meta property="og:locale" content="da_DK">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#070605">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>if (new URLSearchParams(location.search).has('og')) document.documentElement.classList.add('og-shot');</script>
+<link rel="preload" href="bodoni-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="three.module.min.js">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Black Pearl Limousine",
+  "description": "Eksklusiv, elektrisk limousineservice i Mercedes EQV AMG Line og XPeng G9",
+  "telephone": "+4528689050",
+  "email": "kontakt@bplimo.dk",
+  "url": "https://www.bplimo.dk/",
+  "areaServed": "Danmark",
+  "paymentAccepted": "Betaling på stedet"
+}
+</script>
+<style>
+  @font-face { font-family: "Bodoni Moda"; font-style: normal; font-weight: 400 600; font-display: swap; src: url(bodoni-normal-latin.woff2) format("woff2"); }
+  @font-face { font-family: "Bodoni Moda"; font-style: italic; font-weight: 400 500; font-display: swap; src: url(bodoni-italic-latin.woff2) format("woff2"); }
+  @font-face { font-family: "Geist"; font-weight: 100 900; font-display: swap; src: url(geist-latin.woff2) format("woff2"); }
+
+  :root {
+    --ink: #070605;
+    --ink-2: #0e0c0a;
+    --ink-3: #18140f;
+    --pearl: #f5efe6;
+    --muted: #a69d8f;
+    --faint: #7f776b;
+    --gold: #f2c35b;
+    --gold-soft: #e7c58a;
+    --line: rgba(245, 239, 230, .1);
+    --serif: "Bodoni Moda", Georgia, serif;
+    --sans: "Geist", system-ui, sans-serif;
+    --ease: cubic-bezier(.2, .7, .1, 1);
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { background: var(--ink); overflow-x: clip; }
+  html.lenis, html.lenis body { height: auto; }
+  .lenis.lenis-smooth { scroll-behavior: auto !important; }
+  body { margin: 0; color: var(--pearl); font: 300 1.0625rem/1.7 var(--sans); -webkit-font-smoothing: antialiased; }
+  body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 100; opacity: .055;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; }
+  p { margin: 0 0 1em; }
+  h1, h2, h3 { font-family: var(--serif); font-weight: 400; margin: 0; letter-spacing: -.01em; font-variation-settings: "opsz" 96; }
+  h2 { font-size: clamp(2.5rem, 5.2vw, 4.6rem); line-height: 1.02; }
+  h3 { font-size: 1.6rem; line-height: 1.15; font-variation-settings: "opsz" 40; }
+  em { font-style: italic; color: var(--gold); }
+  .wrap { max-width: 1280px; margin: 0 auto; padding: 0 40px; }
+  .section { padding: clamp(100px, 13vw, 180px) 0; }
+  .muted { color: var(--muted); }
+  :focus-visible { outline: 1px solid var(--gold); outline-offset: 4px; border-radius: 4px; }
+  ::selection { background: var(--gold); color: var(--ink); }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 12px; padding: 18px 30px; border-radius: 999px; font: 500 1rem/1 var(--sans); text-decoration: none; border: 0; cursor: pointer; transition: transform .4s var(--ease), box-shadow .4s, background .3s; }
+  .btn-gold { background: linear-gradient(135deg, #f7d88c, var(--gold) 55%, #c9952f); color: var(--ink); box-shadow: 0 0 40px -10px rgba(242, 195, 91, .7); }
+  .btn-gold:hover { box-shadow: 0 0 64px -6px rgba(242, 195, 91, .85); transform: translateY(-1px); }
+  .btn-line { color: var(--pearl); box-shadow: inset 0 0 0 1px var(--line); background: rgba(255,255,255,.02); }
+  .btn-line:hover { box-shadow: inset 0 0 0 1px rgba(245, 239, 230, .4); }
+  .btn svg { width: 18px; height: 18px; transition: transform .4s var(--ease); }
+  .btn:hover svg { transform: translateX(4px); }
+
+  /* Header */
+  .site-header { position: fixed; inset: 0 0 auto; z-index: 50; transition: background .5s; }
+  .site-header.solid { background: rgba(7, 6, 5, .72); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); box-shadow: 0 1px 0 var(--line); }
+  .nav { display: flex; align-items: center; justify-content: space-between; height: 92px; }
+  .mark img { height: 82px; width: auto; }
+  .nav-links { display: flex; align-items: center; gap: 34px; list-style: none; margin: 0; padding: 0; font-size: .95rem; }
+  .nav-links a { text-decoration: none; color: var(--muted); transition: color .3s; }
+  .nav-links a:hover { color: var(--pearl); }
+  .nav-links .btn { padding: 13px 22px; color: var(--ink); }
+  .menu-toggle { display: none; background: none; border: 0; padding: 8px; color: var(--pearl); cursor: pointer; }
+  .menu-toggle svg { width: 28px; height: 28px; }
+
+  /* Hero */
+  .hero { position: relative; min-height: 100svh; display: flex; align-items: center; overflow: hidden; background: radial-gradient(ellipse 55% 65% at 72% 48%, #1f170b 0%, var(--ink) 70%); }
+  #pearl { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .hero > .wrap { min-width: 0; }
+  /* ?og renders a clean frame for the social share image */
+  .og-shot .site-header, .og-shot .hero-meta, .og-shot .morph-label, .og-shot .hero p, .og-shot .hero-actions, .og-shot .kicker, .og-shot body::after { display: none; }
+  .morph-label { position: absolute; z-index: 1; right: max(40px, calc((100vw - 1280px) / 2 + 40px)); top: 20%; display: flex; flex-direction: column; align-items: flex-end; gap: 6px; text-align: right; pointer-events: none; }
+  .morph-label span { font-size: .85rem; color: var(--faint); display: flex; align-items: center; gap: 10px; }
+  .morph-label span::before { content: ""; width: 34px; height: 1px; background: linear-gradient(90deg, transparent, var(--gold)); }
+  .morph-label b { font: italic 400 clamp(1.4rem, 2.2vw, 2rem)/1.1 var(--serif); color: var(--gold); }
+  .morph-label.in b { animation: labelIn .9s var(--ease) both; }
+  @keyframes labelIn { from { opacity: 0; transform: translateY(10px); filter: blur(6px); } }
+  @media (max-width: 820px) { .morph-label { top: 96px; right: 16px; } .morph-label b { font-size: 1.15rem; } }
+  .hero-copy { position: relative; z-index: 1; max-width: 700px; padding: 130px 0 90px; }
+  .kicker { display: inline-flex; align-items: center; gap: 10px; font-size: .95rem; color: var(--muted); margin-bottom: 26px; }
+  .kicker i { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 14px var(--gold); }
+  .hero h1 { font-size: clamp(3rem, 5.2vw, 5.2rem); line-height: .95; letter-spacing: -.02em; margin-bottom: 30px; }
+  .hero h1 .ln { display: block; overflow: hidden; padding-bottom: .1em; }
+  .hero h1 .ln > span { display: inline-block; }
+  .hero p { font-size: 1.15rem; color: var(--muted); max-width: 28em; margin-bottom: 36px; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .hero-meta { position: absolute; z-index: 1; left: 0; right: 0; bottom: 30px; }
+  .hero-meta .wrap { display: flex; justify-content: space-between; font-size: .9rem; color: var(--faint); }
+  @media (prefers-reduced-motion: no-preference) {
+    .hero h1 .ln > span { animation: rise 1.4s var(--ease) both; }
+    .hero h1 .ln:nth-child(2) > span { animation-delay: .12s; }
+    .kicker, .hero p, .hero-actions { animation: fade 1.2s .45s var(--ease) both; }
+    @keyframes rise { from { transform: translateY(105%); } }
+    @keyframes fade { from { opacity: 0; transform: translateY(14px); } }
+  }
+
+  /* Stats */
+  .stats { border-block: 1px solid var(--line); background: var(--ink-2); }
+  .stats .wrap { display: grid; grid-template-columns: repeat(4, 1fr); }
+  .stat { padding: 34px 24px; border-left: 1px solid var(--line); }
+  .stat:first-child { border-left: 0; padding-left: 0; }
+  .stat strong { display: block; font: 400 2.6rem/1 var(--serif); color: var(--gold); margin-bottom: 8px; }
+  .stat span { font-size: .95rem; color: var(--muted); }
+
+  /* Cinematic car band */
+  .cinema { position: relative; height: min(92vh, 860px); overflow: hidden; }
+  .cinema img { position: absolute; inset: -8% 0; width: 100%; height: 116%; object-fit: cover; will-change: transform; }
+  .cinema::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, var(--ink) 0%, transparent 22%, transparent 55%, var(--ink) 100%), linear-gradient(90deg, rgba(7,6,5,.75), transparent 55%); }
+  .cinema .wrap { position: relative; z-index: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; padding-bottom: 90px; }
+  .cinema h2 { max-width: 12em; margin-bottom: 18px; }
+  .cinema p { max-width: 30em; color: var(--muted); }
+
+  /* Why us */
+  .why { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 24px; overflow: hidden; margin-top: 64px; }
+  .why div { background: var(--ink); padding: 36px 32px; transition: background .4s; }
+  .why div:hover { background: var(--ink-3); }
+  .why svg { width: 26px; height: 26px; color: var(--gold); margin-bottom: 22px; }
+  .why h3 { font-size: 1.35rem; margin-bottom: 6px; }
+  .why p { color: var(--muted); margin: 0; font-size: 1rem; }
+
+  /* Experience */
+  .exp { display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(48px, 7vw, 110px); align-items: center; }
+  .exp-img { border-radius: 28px; overflow: hidden; aspect-ratio: 4 / 5; box-shadow: 0 50px 120px -60px rgba(242, 195, 91, .45); }
+  .exp-img img { width: 100%; height: 100%; object-fit: cover; }
+  .exp h2 { margin-bottom: 24px; }
+  .exp .lead { color: var(--muted); }
+  .amen { list-style: none; padding: 0; margin: 30px 0 0; }
+  .amen li { display: flex; gap: 14px; align-items: center; padding: 14px 0; border-top: 1px solid var(--line); }
+  .amen li:last-child { border-bottom: 1px solid var(--line); }
+  .amen li::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 10px var(--gold); flex: none; }
+
+  /* Fleet */
+  .fleet-head { display: flex; justify-content: space-between; align-items: end; gap: 40px; flex-wrap: wrap; margin-bottom: 56px; }
+  .fleet-head p { max-width: 28em; margin: 0; }
+  .car { display: grid; grid-template-columns: 1.3fr 1fr; gap: 0; border-radius: 28px; overflow: hidden; background: linear-gradient(160deg, var(--ink-3), var(--ink-2)); box-shadow: inset 0 0 0 1px var(--line); margin-bottom: 28px; }
+  .car-media { position: relative; min-height: 420px; }
+  .car-media > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease); }
+  .car:hover .car-media > img { transform: scale(1.04); }
+  .car-body { padding: clamp(28px, 4vw, 48px); display: flex; flex-direction: column; }
+  .car-type { font-size: .9rem; color: var(--gold-soft); margin-bottom: 10px; }
+  .car h3 { font-size: clamp(1.8rem, 2.8vw, 2.4rem); margin-bottom: 14px; }
+  .car-body > p { color: var(--muted); }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 24px; padding: 0; list-style: none; }
+  .chips li { font-size: .88rem; padding: 8px 14px; border-radius: 999px; box-shadow: inset 0 0 0 1px var(--line); background: rgba(255,255,255,.02); }
+  .thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: auto; }
+  .thumbs button { padding: 0; border: 0; border-radius: 12px; overflow: hidden; aspect-ratio: 4 / 3; cursor: zoom-in; background: var(--ink); }
+  .thumbs img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--ease), opacity .4s; opacity: .85; }
+  .thumbs button:hover img { transform: scale(1.08); opacity: 1; }
+  .lightbox { position: fixed; inset: 0; z-index: 200; background: rgba(7, 6, 5, .94); display: none; place-items: center; padding: 24px; cursor: zoom-out; }
+  .lightbox.open { display: grid; }
+  .lightbox img { max-height: 88vh; border-radius: 16px; box-shadow: 0 40px 120px -40px rgba(242,195,91,.5); }
+
+  /* Services */
+  .services { background: var(--ink-2); }
+  .svc { list-style: none; margin: 56px 0 0; padding: 0; }
+  .svc li { display: grid; grid-template-columns: .9fr 1.1fr auto; gap: 40px; align-items: start; padding: 38px 0; border-top: 1px solid var(--line); position: relative; }
+  .svc li:last-child { border-bottom: 1px solid var(--line); }
+  .svc li::before { content: ""; position: absolute; left: 0; top: -1px; height: 1px; width: 100%; background: linear-gradient(90deg, var(--gold), transparent); transform: scaleX(0); transform-origin: left; transition: transform .9s var(--ease); }
+  .svc li:hover::before { transform: scaleX(1); }
+  .svc h3 { font-size: clamp(1.8rem, 3vw, 2.6rem); }
+  .svc p { color: var(--muted); margin: 0 0 14px; }
+  .svc .feats { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: .92rem; color: var(--pearl); }
+  .svc .feats span::before { content: "— "; color: var(--gold); }
+  .svc .book { white-space: nowrap; font-size: .92rem; color: var(--gold); text-decoration: none; display: inline-flex; gap: 10px; align-items: center; }
+  .svc .book small { display: block; color: var(--faint); font-size: .85rem; }
+
+  /* About */
+  .about { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(48px, 7vw, 110px); }
+  .about .big { font: 400 clamp(1.7rem, 2.8vw, 2.4rem)/1.25 var(--serif); margin-bottom: 26px; }
+  .about p { color: var(--muted); }
+  .values { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-content: start; }
+  .value { padding: 30px 28px; border-radius: 22px; background: linear-gradient(160deg, var(--ink-3), var(--ink-2)); box-shadow: inset 0 0 0 1px var(--line); }
+  .value h3 { font-size: 1.35rem; margin-bottom: 8px; color: var(--gold-soft); }
+  .value p { margin: 0; font-size: 1rem; }
+
+  /* Booking */
+  .booking { background: radial-gradient(ellipse 60% 80% at 20% 30%, #1f170b 0%, var(--ink) 65%); }
+  .booking-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(48px, 7vw, 100px); align-items: start; }
+  .booking h2 { margin-bottom: 22px; }
+  .direct { display: grid; gap: 14px; margin-top: 36px; }
+  .direct a { display: flex; justify-content: space-between; align-items: center; padding: 22px 24px; border-radius: 18px; text-decoration: none; box-shadow: inset 0 0 0 1px var(--line); background: rgba(255,255,255,.02); transition: box-shadow .3s, background .3s; }
+  .direct a:hover { box-shadow: inset 0 0 0 1px rgba(242,195,91,.5); background: rgba(242,195,91,.04); }
+  .direct small { display: block; font-size: .85rem; color: var(--faint); }
+  .direct b { font-weight: 400; font-size: 1.15rem; }
+  .direct svg { width: 20px; height: 20px; color: var(--gold); }
+  .pay { margin-top: 26px; color: var(--muted); font-size: .95rem; }
+  form { border-radius: 28px; padding: clamp(28px, 4vw, 46px); background: linear-gradient(160deg, var(--ink-3), var(--ink)); box-shadow: inset 0 0 0 1px var(--line), 0 50px 120px -60px rgba(242, 195, 91, .5); display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .field { display: flex; flex-direction: column; gap: 9px; }
+  .field.full { grid-column: 1 / -1; }
+  label { font-size: .9rem; color: var(--muted); }
+  input, select, textarea { font: 300 1.05rem/1.4 var(--sans); color: var(--pearl); background: rgba(7, 6, 5, .7); border: 0; box-shadow: inset 0 0 0 1px var(--line); border-radius: 12px; padding: 15px 16px; width: 100%; color-scheme: dark; }
+  select option { background: var(--ink-2); }
+  input:focus, select:focus, textarea:focus { outline: none; box-shadow: inset 0 0 0 1px var(--gold), 0 0 0 4px rgba(242, 195, 91, .14); }
+  textarea { min-height: 120px; resize: vertical; }
+  ::placeholder { color: var(--faint); }
+  .form-foot { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; }
+  .form-foot p { margin: 0; font-size: .92rem; color: var(--faint); }
+  .form-foot p.ok { color: var(--gold); font-size: 1rem; }
+  .form-foot p.err { color: #ff9a7a; font-size: 1rem; }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+  form button[disabled] { opacity: .6; cursor: wait; }
+
+  footer { padding: 80px 0 34px; text-align: center; }
+  .foot-logo { width: min(420px, 70vw); height: auto; margin: 0 auto 40px; }
+  .foot-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; color: var(--faint); font-size: .92rem; border-top: 1px solid var(--line); padding-top: 26px; text-align: left; }
+  .foot-row a { text-decoration: none; }
+  .foot-row a:hover { color: var(--pearl); }
+
+  @media (max-width: 1000px) {
+    .exp, .about, .booking-grid, .car { grid-template-columns: 1fr; }
+    .car-media { min-height: 300px; }
+    .why { grid-template-columns: 1fr 1fr; }
+    .svc li { grid-template-columns: 1fr; gap: 14px; }
+    .stats .wrap { grid-template-columns: 1fr 1fr; }
+    .stat:nth-child(3) { border-left: 0; padding-left: 0; }
+    .stat { border-top: 1px solid var(--line); }
+    .stat:nth-child(-n+2) { border-top: 0; }
+  }
+  @media (max-width: 820px) {
+    .menu-toggle { display: block; }
+    .nav { height: 80px; }
+    .mark img { height: 58px; }
+    .nav-links { position: fixed; inset: 80px 0 auto 0; flex-direction: column; align-items: stretch; gap: 0; background: rgba(7, 6, 5, .96); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); padding: 8px 24px 28px; border-bottom: 1px solid var(--line); display: none; }
+    .nav-links.open { display: flex; }
+    .nav-links li a:not(.btn) { display: block; padding: 18px 0; border-bottom: 1px solid var(--line); font-size: 1.15rem; color: var(--pearl); }
+    .nav-links .btn { margin-top: 22px; width: 100%; }
+    .hero { align-items: flex-end; }
+    .hero::after { content: ""; position: absolute; inset: 45% 0 0; background: linear-gradient(transparent, rgba(7, 6, 5, .88) 45%); pointer-events: none; }
+    .hero-copy { padding: 0 0 96px; max-width: 100%; }
+    .hero-meta span:last-child { display: none; }
+  }
+  @media (max-width: 640px) {
+    .wrap { padding: 0 16px; }
+    body { font-size: 1rem; }
+    .hero h1 { font-size: clamp(2.7rem, 12.5vw, 3.8rem); }
+    .hero-actions .btn { flex: 1 1 auto; }
+    .why, .values { grid-template-columns: 1fr; }
+    form { grid-template-columns: 1fr; border-radius: 22px; }
+    .stat strong { font-size: 2.1rem; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap nav">
+    <a href="#top" class="mark" aria-label="Black Pearl Limousine – til toppen"><img src="logo-nav.png" alt="Black Pearl Limousine" width="109" height="70"></a>
+    <button class="menu-toggle" aria-label="Åbn menu" aria-expanded="false" aria-controls="nav-links">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 9h16M4 15h16"/></svg>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#ydelser">Ydelser</a></li>
+      <li><a href="#biler">Biler</a></li>
+      <li><a href="#om">Om os</a></li>
+      <li><a href="#booking" class="btn btn-gold">Book din tur</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <canvas id="pearl" aria-hidden="true"></canvas>
+    <div class="morph-label" id="morph-label" aria-hidden="true"><span>Vi kører</span><b>Black Pearl Limousine</b></div>
+    <div class="wrap" style="width:100%">
+      <div class="hero-copy">
+        <div class="kicker"><i></i>Eksklusiv limousineservice i topklasse</div>
+        <h1><span class="ln"><span>Rejsen er en del af</span></span><span class="ln"><span><em>destinationen.</em></span></span></h1>
+        <p>Komfort, stil og luksus i en 100% elektrisk Mercedes EQV AMG Line med Burmester® lydsystem og professionel chauffør – i hele Danmark.</p>
+        <div class="hero-actions">
+          <a href="#booking" class="btn btn-gold">Book din tur
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+          <a href="#biler" class="btn btn-line">Se vores biler</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-meta"><div class="wrap"><span>Betaling sker på stedet</span><span>Lufthavn, event og bryllup i hele Danmark</span></div></div>
+  </section>
+
+  <div class="stats">
+    <div class="wrap">
+      <div class="stat"><strong>100%</strong><span>elektrisk flåde</span></div>
+      <div class="stat"><strong>6</strong><span>passagerer – op til</span></div>
+      <div class="stat"><strong>2</strong><span>eksklusive biler</span></div>
+      <div class="stat"><strong>5★</strong><span>serviceoplevelse</span></div>
+    </div>
+  </div>
+
+  <section class="cinema" aria-label="Mercedes EQV AMG Line">
+    <img src="hero-car.jpg" alt="Sort Mercedes EQV AMG Line foran en glasfacade om aftenen" loading="lazy" id="cinema-img">
+    <div class="wrap">
+      <h2>En rejse ud over det <em>sædvanlige</em>.</h2>
+      <p>Topmoderne elektrisk luksus, diskret service og en chauffør, der er klar, når du er.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>Hvorfor vælge <em>os</em>?</h2>
+      <div class="why">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M13 3L5 13h6l-1 8 8-10h-6z"/></svg><h3>Mercedes EQV AMG Line</h3><p>Topmoderne elektrisk luksus</p></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 10v4h4l5 4V6L8 10zM16.5 9a4 4 0 0 1 0 6M19 6.5a7.5 7.5 0 0 1 0 11"/></svg><h3>Burmester® lydsystem</h3><p>Premium lyd til din rejse</p></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6z"/></svg><h3>Sikkerhed</h3><p>Professionel og diskret service</p></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3>Altid punktlig</h3><p>Vi er klar, når du er</p></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg><h3>VIP-behandling</h3><p>Førsteklasses oplevelse</p></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><h3>Hele Danmark</h3><p>Lufthavn, event og meget mere</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap exp">
+      <div class="exp-img"><img src="eqv-lyd.jpg" alt="Sorte lædersæder, Burmester-højttaler og blå ambient belysning i vores Mercedes EQV" loading="lazy"></div>
+      <div>
+        <h2>Luksus i hver <em>detalje</em>.</h2>
+        <p class="lead">Vores Mercedes EQV AMG Line er udstyret med det bedste inden for komfort og underholdning. Burmester®-surround-lydsystemet skaber den perfekte atmosfære, mens de håndlavede lædersæder sikrer en uovertruffen rejseoplevelse.</p>
+        <ul class="amen">
+          <li>Burmester® surround-lydsystem</li>
+          <li>Premium lædersæder</li>
+          <li>Ambient belysning</li>
+          <li>Aircondition i hele kabinen</li>
+          <li>USB-opladning og WiFi</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="biler" style="padding-top:0">
+    <div class="wrap">
+      <div class="fleet-head">
+        <h2>Kør i <em>særklasse</em>.</h2>
+        <p class="muted">Vores flåde består udelukkende af elektriske luksusbiler i sort. Tryk på et billede for at se interiøret.</p>
+      </div>
+      <article class="car">
+        <div class="car-media"><img src="mercedes-eqv.jpg" alt="Sort Mercedes EQV 300 AMG Line om natten" loading="lazy"></div>
+        <div class="car-body">
+          <div class="car-type">Elektrisk luksus-MPV, vores flagskib</div>
+          <h3>Mercedes EQV 300 AMG Line</h3>
+          <p>100% elektrisk luksus-MPV i sort med AMG Line-eksteriør, håndlavede lædersæder og Burmester® surround-lydsystem. Rummelig kabine med plads til hele selskabet.</p>
+          <ul class="chips"><li>100% elektrisk</li><li>Op til 6 passagerer</li><li>AMG Line</li><li>Burmester® lyd</li><li>Ambient belysning</li><li>WiFi ombord</li></ul>
+          <div class="thumbs">
+            <button data-full="eqv-kabine-1.jpg" aria-label="Se interiørbillede 1"><img src="eqv-kabine-1.jpg" alt="Bagsæder i sort læder i vores Mercedes EQV" loading="lazy"></button>
+            <button data-full="eqv-kabine-2.jpg" aria-label="Se interiørbillede 2"><img src="eqv-kabine-2.jpg" alt="Sæderække i sort læder med hvide syninger i vores Mercedes EQV" loading="lazy"></button>
+            <button data-full="eqv-kabine-3.jpg" aria-label="Se interiørbillede 3"><img src="eqv-kabine-3.jpg" alt="Kabinen i vores Mercedes EQV set gennem den åbne skydedør" loading="lazy"></button>
+          </div>
+        </div>
+      </article>
+      <article class="car">
+        <div class="car-media"><img src="xpeng-g9.jpg" alt="Sort XPeng G9" loading="lazy"></div>
+        <div class="car-body">
+          <div class="car-type">Elektrisk luksus-SUV</div>
+          <h3>XPeng G9</h3>
+          <p>En elektrisk luksus-SUV i sort med panoramakomfort, førsteklasses materialer og lynhurtig opladning. Perfekt til den diskrete, moderne rejse.</p>
+          <ul class="chips"><li>100% elektrisk</li><li>Op til 4 passagerer</li><li>Panoramakomfort</li><li>Hurtigopladning</li><li>Premium læder</li></ul>
+          <div class="thumbs">
+            <button data-full="xpeng-g9-interior-1.jpg" aria-label="Se interiørbillede 1"><img src="xpeng-g9-interior-1.jpg" alt="Cockpit i XPeng G9" loading="lazy"></button>
+            <button data-full="xpeng-g9-interior-2.jpg" aria-label="Se interiørbillede 2"><img src="xpeng-g9-interior-2.jpg" alt="Kabine i XPeng G9" loading="lazy"></button>
+            <button data-full="xpeng-g9-interior-3.jpg" aria-label="Se interiørbillede 3"><img src="xpeng-g9-interior-3.jpg" alt="Bagsæder i XPeng G9" loading="lazy"></button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="Billede"><img alt=""></div>
+
+  <section class="section services" id="ydelser">
+    <div class="wrap">
+      <h2>Skræddersyet <em>til dig</em>.</h2>
+      <p class="muted" style="max-width:34em;margin-top:18px">Alle ydelser inkluderer professionel chauffør. Kontakt os for en uforpligtende pris.</p>
+      <ul class="svc">
+        <li><h3>Lufthavnstransfer</h3><div><p>Komfortabel og punktlig transport til og fra Københavns Lufthavn, Billund og andre lufthavne. Fast pris – ingen overraskelser.</p><div class="feats"><span>Meet &amp; greet</span><span>Hjælp med bagage</span><span>Flight tracking</span><span>30 min gratis ventetid</span></div></div><a href="#booking" class="book" data-service="Lufthavnstransfer">Book<small>Kontakt for pris</small></a></li>
+        <li><h3>Timekørsel</h3><div><p>Fleksibel kørsel til møder, arrangementer eller sightseeing. Din chauffør er til rådighed i hele perioden.</p><div class="feats"><span>Minimum 2 timer</span><span>Fleksibel rute</span><span>Professionel chauffør</span><span>Forfriskninger ombord</span></div></div><a href="#booking" class="book" data-service="Timekørsel">Book<small>Kontakt for pris</small></a></li>
+        <li><h3>Event og VIP</h3><div><p>Gør et uforglemmeligt indtog til galaer, premierer, firmaarrangementer og andre særlige begivenheder.</p><div class="feats"><span>Rød løber-service</span><span>Tilpasset rute</span><span>VIP-behandling</span><span>Diskret service</span></div></div><a href="#booking" class="book" data-service="Event og VIP">Book<small>Kontakt for pris</small></a></li>
+        <li><h3>Bryllupskørsel</h3><div><p>Gør jeres store dag endnu mere magisk med stilfuld limousinetransport for brudeparret og gæsterne.</p><div class="feats"><span>Dekoreret bil</span><span>Drikkevarer</span><span>Fotostop undervejs</span><span>Fleksibel tidsplan</span></div></div><a href="#booking" class="book" data-service="Bryllupskørsel">Book<small>Kontakt for pris</small></a></li>
+        <li><h3>Konfirmationskørsel</h3><div><p>Fejr den store dag med en stilfuld og mindeværdig kørsel for konfirmanden og familien.</p><div class="feats"><span>Festlig stemning</span><span>Fotostop undervejs</span><span>Fleksibel tidsplan</span><span>Plads til familien</span></div></div><a href="#booking" class="book" data-service="Konfirmationskørsel">Book<small>Kontakt for pris</small></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="om">
+    <div class="wrap about">
+      <div>
+        <h2 style="margin-bottom:28px">Om Black Pearl <em>Limousine</em>.</h2>
+        <p class="big">Grundlagt med en vision om at tilbyde Danmarks mest eksklusive limousineservice.</p>
+        <p>Med en dyb passion for service i verdensklasse og øje for detaljer har vi opbygget en virksomhed, der sætter nye standarder for komfort og elegance inden for persontransport.</p>
+        <p>Vi tror på, at rejsen er lige så vigtig som destinationen. Uanset om det drejer sig om en lufthavnstransfer, et bryllup eller en vigtig forretningsrejse, leverer vi en oplevelse, der overgår alle forventninger – med punktlighed, service og et personligt touch.</p>
+      </div>
+      <div class="values">
+        <div class="value"><h3>Kvalitet</h3><p class="muted">Vi går aldrig på kompromis med komfort og service.</p></div>
+        <div class="value"><h3>Punktlighed</h3><p class="muted">Vi er altid klar, præcis til tiden.</p></div>
+        <div class="value"><h3>Sikkerhed</h3><p class="muted">Fortrolighed og professionel opførsel.</p></div>
+        <div class="value"><h3>Personlig service</h3><p class="muted">Hver kunde behandles som VIP.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section booking" id="booking">
+    <div class="wrap booking-grid">
+      <div>
+        <h2>Book din <em>tur</em>.</h2>
+        <p class="muted">Udfyld formularen, så vender vi hurtigst muligt tilbage med en bekræftelse og pris. Du kan også kontakte os direkte.</p>
+        <div class="direct">
+          <a href="tel:+4528689050"><span><small>Ring til os</small><b>+45 28 68 90 50</b></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+          <a href="mailto:kontakt@bplimo.dk"><span><small>Send en e-mail</small><b>kontakt@bplimo.dk</b></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+        </div>
+        <p class="pay">Betaling sker på stedet.</p>
+      </div>
+      <form id="booking-form" novalidate>
+        <div class="field"><label for="f-name">Navn</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="f-phone">Telefon</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required></div>
+        <div class="field full"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="f-service">Ydelse</label>
+          <select id="f-service" name="service">
+            <option>Lufthavnstransfer</option><option>Timekørsel</option><option>Event og VIP</option><option>Bryllupskørsel</option><option>Konfirmationskørsel</option><option>Andet</option>
+          </select></div>
+        <div class="field"><label for="f-car">Bil</label>
+          <select id="f-car" name="car"><option>Mercedes EQV (op til 6)</option><option>XPeng G9 (op til 4)</option><option>Ingen præference</option></select></div>
+        <div class="field"><label for="f-date">Dato</label><input id="f-date" name="date" type="date" required></div>
+        <div class="field"><label for="f-time">Tidspunkt</label><input id="f-time" name="time" type="time" required></div>
+        <div class="field"><label for="f-from">Afhentning</label><input id="f-from" name="from" type="text" placeholder="Adresse eller lufthavn" required></div>
+        <div class="field"><label for="f-to">Destination</label><input id="f-to" name="to" type="text" placeholder="Adresse eller lufthavn"></div>
+        <div class="field"><label for="f-pax">Antal passagerer</label><input id="f-pax" name="pax" type="number" min="1" max="6" value="2"></div>
+        <div class="field"><label for="f-flight">Flynummer (valgfri)</label><input id="f-flight" name="flight" type="text" placeholder="Fx SK1234"></div>
+        <div class="field full"><label for="f-msg">Besked</label><textarea id="f-msg" name="message" placeholder="Særlige ønsker, ekstra stop, bagage eller andet"></textarea></div>
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="form-foot">
+          <button type="submit" class="btn btn-gold">Send bookingforespørgsel</button>
+          <p id="form-status" role="status" aria-live="polite">Åbner dit mailprogram med forespørgslen udfyldt.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img class="foot-logo" src="logo.png" alt="Black Pearl Limousine" width="760" height="488" loading="lazy">
+    <div class="foot-row">
+      <span>© <span id="y">2026</span> Black Pearl Limousine</span>
+      <a href="tel:+4528689050">+45 28 68 90 50</a>
+      <a href="mailto:kontakt@bplimo.dk">kontakt@bplimo.dk</a>
+      <a href="/privatlivspolitik">Privatlivspolitik</a>
+    </div>
+  </div>
+</footer>
+
+<script src="lenis.min.js"></script>
+<script type="module" src="morph.js"></script>
+<script>
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  if (!location.hash) scrollTo(0, 0);
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.getElementById('y').textContent = new Date().getFullYear();
+
+  let lenis = null;
+  if (window.Lenis && !reduce) {
+    lenis = new Lenis({ lerp: 0.09 });
+    const raf = t => { lenis.raf(t); requestAnimationFrame(raf); };
+    requestAnimationFrame(raf);
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
+    const id = a.getAttribute('href');
+    const el = id === '#top' ? document.body : document.querySelector(id);
+    if (!el) return;
+    e.preventDefault();
+    if (lenis) lenis.scrollTo(id === '#top' ? 0 : el, { offset: -92, duration: 1.6 });
+    else el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+  }));
+
+  // Header glass + slow parallax on the cinematic car photo
+  const header = document.querySelector('.site-header');
+  const cinema = document.getElementById('cinema-img');
+  const onScroll = () => {
+    header.classList.toggle('solid', scrollY > innerHeight * 0.6);
+    if (!reduce) { const r = cinema.parentElement.getBoundingClientRect(); cinema.style.transform = `translateY(${(r.top + r.height / 2 - innerHeight / 2) * -0.08}px)`; }
+  };
+  onScroll();
+  addEventListener('scroll', onScroll, { passive: true });
+
+  const toggle = document.querySelector('.menu-toggle');
+  const links = document.getElementById('nav-links');
+  const setMenu = open => { links.classList.toggle('open', open); toggle.setAttribute('aria-expanded', open); toggle.setAttribute('aria-label', open ? 'Luk menu' : 'Åbn menu'); };
+  toggle.addEventListener('click', () => setMenu(!links.classList.contains('open')));
+  links.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+
+  // Interior gallery lightbox
+  const lb = document.getElementById('lightbox'), lbImg = lb.querySelector('img');
+  document.querySelectorAll('.thumbs button').forEach(b => b.addEventListener('click', () => { lbImg.src = b.dataset.full; lbImg.alt = b.querySelector('img').alt; lb.classList.add('open'); }));
+  lb.addEventListener('click', () => lb.classList.remove('open'));
+  addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('open'); });
+
+  // Service rows preselect the service; dates can't be in the past
+  const svcSelect = document.getElementById('f-service');
+  document.querySelectorAll('[data-service]').forEach(a => a.addEventListener('click', () => { svcSelect.value = a.dataset.service; }));
+  const today = new Date(), pad = n => String(n).padStart(2, '0');
+  document.getElementById('f-date').min = `${today.getFullYear()}-${pad(today.getMonth() + 1)}-${pad(today.getDate())}`;
+
+  // Booking form: sends through Simply's mail server via /api/send (arrives as ordinary mail from
+  // kontakt@bplimo.dk). If that isn't available it uses Web3Forms when a key is set, else the mail app.
+  const WEB3FORMS_KEY = '';
+  const form = document.getElementById('booking-form');
+  const status = document.getElementById('form-status');
+  const sendBtn = form.querySelector('button[type="submit"]');
+  status.textContent = 'Forespørgslen sendes direkte til Black Pearl Limousine.';
+  const setStatus = (text, cls) => { status.textContent = text; status.className = cls || ''; };
+
+  async function sendDirect(f, when) {
+    const res = await fetch('/api/send', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ name: f.name.value, phone: f.phone.value, email: f.email.value, service: f.service.value, car: f.car.value, when,
+        from: f.from.value, to: f.to.value, pax: f.pax.value, flight: f.flight.value, message: f.message.value, botcheck: f.botcheck.checked }),
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok || !data.ok) {
+      const err = new Error(data.error || res.status);
+      // only fall back when the mail server itself is unavailable, not when the input was rejected
+      err.fallback = !['invalid', 'rate', 'origin'].includes(data.error);
+      throw err;
+    }
+  }
+  async function sendWeb3Forms(subject, fields, f) {
+    const res = await fetch('https://api.web3forms.com/submit', {
+      method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({ access_key: WEB3FORMS_KEY, subject, from_name: 'bplimo.dk', replyto: f.email.value, ...fields, botcheck: f.botcheck.checked }),
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok || !data.success) throw new Error(data.message || res.status);
+  }
+
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const f = e.target;
+    if (!f.reportValidity()) return;
+    const when = new Date(f.date.value + 'T' + f.time.value).toLocaleString('da-DK', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+    const subject = `Booking: ${f.service.value} – ${when}`;
+    const fields = { Navn: f.name.value, Telefon: f.phone.value, 'E-mail': f.email.value, Ydelse: f.service.value, Bil: f.car.value, Tidspunkt: when,
+      Afhentning: f.from.value, Destination: f.to.value || '–', Passagerer: f.pax.value, Flynummer: f.flight.value || '–', Besked: f.message.value || '–' };
+    sendBtn.disabled = true;
+    setStatus('Sender forespørgslen …');
+    try {
+      try { await sendDirect(f, when); }
+      catch (direct) {
+        if (direct.fallback === false) throw direct;
+        if (WEB3FORMS_KEY) await sendWeb3Forms(subject, fields, f);
+        else {
+          const body = Object.entries(fields).map(([k, v]) => `${k}: ${v}`).join('\n');
+          setStatus('Dit mailprogram åbnes med forespørgslen udfyldt. Tryk send dér.');
+          location.href = `mailto:kontakt@bplimo.dk?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+          return;
+        }
+      }
+      f.reset(); document.getElementById('f-pax').value = 2;
+      setStatus('Tak! Din bookingforespørgsel er sendt. Vi vender tilbage med en bekræftelse hurtigst muligt.', 'ok');
+    } catch (err) {
+      setStatus('Forespørgslen kunne ikke sendes. Ring i stedet på +45 28 68 90 50 eller skriv til kontakt@bplimo.dk.', 'err');
+    } finally {
+      sendBtn.disabled = false;
+    }
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "bplimo-hjemmeside",
+  "private": true,
+  "description": "Black Pearl Limousine – bplimo.dk",
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "nodemailer": "6.9.16"
+  }
+}
