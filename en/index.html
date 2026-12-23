@@ -107,6 +107,7 @@
   ]
 }
 </script>
+<style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
 <link rel="stylesheet" href="/site.css">
 <script src="/site.js" defer></script>
 <script src="/forside.js" defer></script>
@@ -117,17 +118,16 @@
 
 <header class="top" id="header">
   <a class="top__logo" href="#top"><img src="/img/logo-top.webp" alt="Black Pearl Limousine, to the top" width="300" height="215"></a>
-  <a class="top__lang" href="/" lang="da" hreflang="da">Dansk</a>
   <button class="top__menu" id="menu-btn" aria-expanded="false" aria-controls="menu" data-close="Close">Menu</button>
   <nav class="top__nav" id="menu" aria-label="Main menu">
     <a href="#services">Services</a>
     <a href="#car">The car</a>
     <a href="#about">About us</a>
-    <a class="top__lang-wide" href="/" lang="da" hreflang="da">Dansk</a>
     <a class="tel" href="tel:+4528689050">+45 28 68 90 50</a>
     <a class="wa wa--icon" href="https://wa.me/4528689050?text=Hello%20Black%20Pearl%20Limousine.%20I%20have%20a%20question%3A%20" target="_blank" rel="noopener"><span>WhatsApp</span></a>
     <a class="btn btn--s" href="#booking">Book your ride</a>
   </nav>
+  <div class="lang" role="group" aria-label="Language"><a href="/" lang="da" hreflang="da"><span class="lang__word">Dansk</span><span class="lang__code" aria-hidden="true">DA</span></a><span class="lang__on" aria-current="true"><span class="lang__word">English</span><span class="lang__code" aria-hidden="true">EN</span></span></div>
 </header>
 
 <main id="indhold">

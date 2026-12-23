@@ -24,6 +24,7 @@
 <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/fonts/ysabeau.woff2" as="font" type="font/woff2" crossorigin>
+<style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
 <link rel="stylesheet" href="/site.css">
 <script src="/site.js" defer></script>
 <script type="application/ld+json">
@@ -55,17 +56,16 @@
 
 <header class="top" id="header">
   <a class="top__logo" href="/"><img src="/img/logo-top.webp" alt="Black Pearl Limousine, til forsiden" width="300" height="215"></a>
-  <a class="top__lang" href="/en/confirmation-car" lang="en" hreflang="en">English</a>
   <button class="top__menu" id="menu-btn" aria-expanded="false" aria-controls="menu" data-close="Luk">Menu</button>
   <nav class="top__nav" id="menu" aria-label="Hovedmenu">
     <a href="/#ydelser">Ydelser</a>
     <a href="/#biler">Kabinen</a>
     <a href="/#om">Om os</a>
-    <a class="top__lang-wide" href="/en/confirmation-car" lang="en" hreflang="en">English</a>
     <a class="tel" href="tel:+4528689050">+45 28 68 90 50</a>
     <a class="wa wa--icon" href="https://wa.me/4528689050?text=Hej%20Black%20Pearl%20Limousine.%20Jeg%20har%20et%20sp%C3%B8rgsm%C3%A5l%20om%20konfirmationsk%C3%B8rsel%3A%20" target="_blank" rel="noopener"><span>WhatsApp</span></a>
     <a class="btn btn--s" href="/#booking">Book din tur</a>
   </nav>
+  <div class="lang" role="group" aria-label="Sprog"><span class="lang__on" aria-current="true"><span class="lang__word">Dansk</span><span class="lang__code" aria-hidden="true">DA</span></span><a href="/en/confirmation-car" lang="en" hreflang="en"><span class="lang__word">English</span><span class="lang__code" aria-hidden="true">EN</span></a></div>
 </header>
 
 <main id="indhold">

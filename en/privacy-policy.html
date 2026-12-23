@@ -14,13 +14,19 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
   @font-face { font-family: "Ysabeau"; font-weight: 300 600; font-display: swap; src: url(/fonts/ysabeau.woff2) format("woff2"); }
+  @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
   *, *::before, *::after { box-sizing: border-box; }
   html { background: #000; color-scheme: dark; -webkit-text-size-adjust: 100%; }
   body { margin: 0; background: #000; color: #efebe4; font: 400 1.25rem/1.55 "Ysabeau", "Gill Sans", "Optima", sans-serif; font-variant-numeric: lining-nums; -webkit-font-smoothing: antialiased; }
   .wrap { max-width: 820px; margin: 0 auto; padding: 14px 20px 72px; }
   header { display: flex; justify-content: space-between; align-items: center; margin-bottom: clamp(48px, 9vw, 96px); }
   header img { display: block; height: 84px; width: auto; }
-  header nav { display: flex; gap: 28px; }
+  header nav { display: flex; align-items: center; gap: 22px; }
+  .lang { flex: none; display: flex; border-radius: 99px; box-shadow: inset 0 0 0 1px rgba(239, 235, 228, .5); font-weight: 500; line-height: 1; }
+  .lang > * { display: grid; place-content: center; height: 46px; padding: 0 14px 1px; border-radius: 99px; text-decoration: none; }
+  .lang a:hover { box-shadow: inset 0 0 0 1.5px #efebe4; }
+  .lang .lang__on { height: 38px; margin: 4px; background: #f1ece3 url(/img/perle.jpg) 20% 40% / 460px auto; color: #15110c; view-transition-name: lang; }
+  .lang__code { display: none; }
   header a.back { padding: 10px 0; text-decoration: none; }
   header a.back:hover { text-decoration: underline; text-underline-offset: .25em; text-decoration-thickness: 1px; }
   h1 { margin: 0 0 40px; font-size: clamp(2.5rem, 7vw, 4.6rem); font-weight: 300; line-height: 1.02; letter-spacing: -.022em; }
@@ -29,12 +35,20 @@
   a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px; }
   a[href^="tel:"] { white-space: nowrap; }
   :focus-visible { outline: 2px solid #e2b566; outline-offset: 4px; border-radius: 4px; }
-  footer { margin-top: 80px; color: #b0a99e; font-size: 1.1rem; }
+  footer { display: flex; flex-wrap: wrap; align-items: center; gap: 0 28px; margin-top: 80px; color: #b0a99e; font-size: 1.1rem; }
+  footer a { padding: 9px 0; }
+  @media (max-width: 559px) { header a.back { display: none; } }
+  @media (max-width: 479px) {
+    .lang > * { width: 52px; padding-inline: 0; }
+    .lang .lang__on { width: 46px; }
+    .lang__word { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .lang__code { display: inline; }
+  }
 </style>
 </head>
 <body>
   <div class="wrap">
-    <header><a href="/en"><img src="/img/logo-top.webp" alt="Black Pearl Limousine" width="300" height="215"></a><nav><a class="back" href="/privatlivspolitik" lang="da" hreflang="da">Dansk</a><a class="back" href="/en">To the front page</a></nav></header>
+    <header><a href="/en"><img src="/img/logo-top.webp" alt="Black Pearl Limousine" width="300" height="215"></a><nav><a class="back" href="/en">To the front page</a><div class="lang" role="group" aria-label="Language"><a href="/privatlivspolitik" lang="da" hreflang="da"><span class="lang__word">Dansk</span><span class="lang__code" aria-hidden="true">DA</span></a><span class="lang__on" aria-current="true"><span class="lang__word">English</span><span class="lang__code" aria-hidden="true">EN</span></span></div></nav></header>
     <main>
     <h1>Privacy policy</h1>
     <p>Data controller: Black Pearl Limousine, contact: <a href="mailto:kontakt@bplimo.dk">kontakt@bplimo.dk</a>, phone: <a href="tel:+4528689050">+45 28 68 90 50</a>.</p>
@@ -64,7 +78,7 @@
     <p>You can complain to the Danish Data Protection Agency if you think we handle your data wrongly: <a href="https://www.datatilsynet.dk" rel="noopener">datatilsynet.dk</a>.</p>
     </main>
 
-    <footer>Black Pearl Limousine</footer>
+    <footer><span>Black Pearl Limousine</span><a href="/en">To the front page</a></footer>
   </div>
 </body>
 </html>
