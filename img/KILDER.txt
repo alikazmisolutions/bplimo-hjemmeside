@@ -14,4 +14,9 @@ konfirmation*     Balloner                Janay Peters                  https://
 koebenhavn*       Trafik om natten        Jonas Schöne                  https://unsplash.com/photos/fFkeB152AYA
 skilt*            Lys bag chaufføren      Zyanya BMO                    https://unsplash.com/photos/ZB84Fh8TWq8
 
+Filerne med -bred i navnet er brede udsnit af de samme billeder til undersiderne.
+
+WhatsApp-symbolet (whatsapp.svg) er fra Simple Icons (CC0, https://simpleicons.org).
+Navnet og mærket tilhører WhatsApp LLC og bruges kun til at vise, at man kan skrive dertil.
+
 Skrift: Ysabeau (SIL Open Font License, se fonts/OFL-Ysabeau.txt)

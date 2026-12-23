@@ -1,5 +1,6 @@
 {
   "cleanUrls": true,
+  "trailingSlash": false,
   "redirects": [
     { "source": "/ydelser", "destination": "/#ydelser", "permanent": true },
     { "source": "/biler", "destination": "/#biler", "permanent": true },
@@ -8,8 +9,8 @@
     { "source": "/kontakt", "destination": "/#booking", "permanent": true }
   ],
   "headers": [
-    { "source": "/(.*)\\.(woff2|js)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }] },
-    { "source": "/(.*)\\.(jpg|png|avif|webp)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }] },
+    { "source": "/(.*)\\.woff2", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }] },
+    { "source": "/(.*)\\.(jpg|png|avif|webp|svg)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }] },
     {
       "source": "/(.*)",
       "headers": [
