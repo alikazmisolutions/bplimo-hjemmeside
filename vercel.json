@@ -9,7 +9,7 @@
   ],
   "headers": [
     { "source": "/(.*)\\.(woff2|js)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }] },
-    { "source": "/(.*)\\.(jpg|png)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }] },
+    { "source": "/(.*)\\.(jpg|png|avif|webp)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }] },
     {
       "source": "/(.*)",
       "headers": [

@@ -1,0 +1,17 @@
+Billeder på bplimo.dk
+
+Egne billeder (Black Pearl Limousine)
+Bilen på forsiden, kabinen, sæderne, Burmester-højttaleren, logoet og portrættet af chaufføren.
+Bilen er sat ind foran Operaen, og kabinebillederne er lyssat som aften.
+
+Unsplash (fri licens, også til erhverv: https://unsplash.com/license)
+hero-*            Operaen i København     Rasmus Lauridsen              https://unsplash.com/photos/bsTw-CKKhx4
+lufthavn*         Fly ved landing         Josue Isai Ramos Figueroa     https://unsplash.com/photos/n2NBgIx3A28
+timekoersel*      Nyhavn                  Stephan Mahlke                https://unsplash.com/photos/OCiimiuTvpY
+event*            Glas og lys             Billy Huynh                   https://unsplash.com/photos/saS98jKhVjA
+bryllup*          Bryllupspar             Andreas Rønningen             https://unsplash.com/photos/S2YssLw97l4
+konfirmation*     Balloner                Janay Peters                  https://unsplash.com/photos/PJ5g8YX76XU
+koebenhavn*       Trafik om natten        Jonas Schöne                  https://unsplash.com/photos/fFkeB152AYA
+skilt*            Lys bag chaufføren      Zyanya BMO                    https://unsplash.com/photos/ZB84Fh8TWq8
+
+Skrift: Ysabeau (SIL Open Font License, se fonts/OFL-Ysabeau.txt)
